@@ -1,0 +1,10 @@
+﻿  music.cpp
+C:\Users\Honor\Desktop\playlist\music.cpp(77,25): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\Honor\Desktop\playlist\music.cpp(99,20): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Honor\Desktop\playlist\music.cpp(106,25): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\Honor\Desktop\playlist\music.cpp(117,25): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\Honor\Desktop\playlist\music.cpp(139,20): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Honor\Desktop\playlist\music.cpp(146,25): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\Honor\Desktop\playlist\music.cpp(158,21): warning C4018: <: несоответствие типов со знаком и без знака
+C:\Users\Honor\Desktop\playlist\music.cpp(207,20): warning C4018: <: несоответствие типов со знаком и без знака
+LINK : fatal error LNK1168: не удается открыть C:\Users\Honor\Desktop\playlist\Debug\playlist.exe для записи
